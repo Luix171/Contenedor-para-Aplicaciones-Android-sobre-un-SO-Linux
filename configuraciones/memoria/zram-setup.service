@@ -1,0 +1,11 @@
+[Unit]
+Description=Configurar swap comprimida zRAM (1 GiB, LZ4)
+After=local-fs.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/zram-setup
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target

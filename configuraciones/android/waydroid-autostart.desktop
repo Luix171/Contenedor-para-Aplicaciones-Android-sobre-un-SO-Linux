@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Waydroid Autoarranque
+Comment=Inicia la sesion y la interfaz de Android al entrar en Wayland
+Exec=/home/padredev123/.local/bin/waydroid-autostart.sh
+Hidden=false
+NoDisplay=false
+X-GNOME-Autostart-enabled=true
+X-GNOME-Autostart-Delay=4

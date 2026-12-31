@@ -1,0 +1,5 @@
+XDG_SESSION_TYPE=wayland
+WAYLAND_DISPLAY=wayland-0
+srwxrwxr-x 1 padredev123 padredev123 0 dic 31 16:23 /run/user/1000/wayland-0
+ro.hardware.gralloc = default
+ro.hardware.egl = swiftshader

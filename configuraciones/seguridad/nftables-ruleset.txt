@@ -1,0 +1,25 @@
+table ip6 lxc {
+	chain postrouting {
+		type nat hook postrouting priority srcnat; policy accept;
+		ip6 saddr fc42:5009:ba4b:5ab0::/64 ip6 daddr != fc42:5009:ba4b:5ab0::/64 counter packets 3 bytes 957 masquerade
+	}
+}
+table inet lxc {
+	chain input {
+		type filter hook input priority filter; policy accept;
+		iifname "waydroid0" udp dport { 53, 67 } accept
+		iifname "waydroid0" tcp dport { 53, 67 } accept
+	}
+
+	chain forward {
+		type filter hook forward priority filter; policy accept;
+		iifname "waydroid0" accept
+		oifname "waydroid0" accept
+	}
+}
+table ip lxc {
+	chain postrouting {
+		type nat hook postrouting priority srcnat; policy accept;
+		ip saddr 192.168.240.0/24 ip daddr != 192.168.240.0/24 counter packets 8 bytes 593 masquerade
+	}
+}

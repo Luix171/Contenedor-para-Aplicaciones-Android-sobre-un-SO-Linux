@@ -189,6 +189,7 @@ sed
 sensible-utils
 shim-signed
 sqv
+strace
 sudo
 systemd
 systemd-sysv
